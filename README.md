@@ -50,6 +50,14 @@ one file.
 
 ## Getting started
 
+Install Flutter with Dart 3.3 or newer and run `flutter doctor` first.
+Run the commands below from the repository root. Firebase configuration and
+the Firebase CLI sign-in must use your own Firebase project.
+
+After configuration, run `flutter analyze` for static checks.
+When switching accounts, the app clears orders, errors, and loading state before
+subscribing to the new partner's orders.
+
 ```bash
 flutter pub get
 dart pub global activate flutterfire_cli

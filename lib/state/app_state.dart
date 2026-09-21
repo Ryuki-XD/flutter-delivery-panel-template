@@ -45,9 +45,11 @@ class AppState extends ChangeNotifier {
   void _onAuthChanged(User? user) {
     _orderSub?.cancel();
     _orderSub = null;
+    _all = const [];
+    _error = null;
+    _loading = user != null;
 
     if (user == null) {
-      _all = const [];
       notifyListeners();
       return;
     }
